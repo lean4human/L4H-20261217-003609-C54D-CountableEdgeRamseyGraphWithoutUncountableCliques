@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-003609-C54D-CountableEdgeRamseyGraphWithoutUncountableCliques",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "ef556d14638a5cfa67c26e5c0c292e875bbc0d22a0a00d91bda87d17d9f26547",
+      "source": {
+        "revision": "743f19d764e043e3943125d4fa4fb17e6a6ff3e3",
+        "path": "README.md",
+        "sha256": "af5d8ce9cbcd96f761b6e44ad3eafb8da12e338ec749d39cd253e29677bc6824",
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal"
+        ],
+        "locator": "Section 11, Definition of Symbol VIII and discussion immediately after Problem 52, printed pages 38–39 (PDF pages 22–23)",
+        "prior_credit": "Erdős and Hajnal discuss the existence question through edge decompositions. Komjáth and Shelah restate it and obtain a relative consistency result using a measurable cardinal and the continuum hypothesis in the ground model."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a graph $G$ containing no clique of cardinality $\\aleph_1$ such that every edge coloring of $G$ with countably many colors has a monochromatic clique of cardinality $\\aleph_0$?",
+          "title": "A graph without uncountable cliques forcing a countably infinite monochromatic clique (Erdős Problem 1174, second question)",
+          "value": "The target makes the quantifier order explicit. A single graph must satisfy the clique bound and work for every countable edge coloring, while the countably infinite clique and its color may depend on the coloring."
+        },
+        "zh": {
+          "statement": "是否存在一个图 $G$，它不含基数为 $\\aleph_1$ 的团，且无论如何用可数种颜色给 $G$ 的边染色，都有一个基数为 $\\aleph_0$ 的单色团？",
+          "title": "没有不可数团且在可数染边下强制出现可数无限单色团的图（Erdős 第 1174 题第二问）",
+          "value": "形式化目标明确了量词顺序。同一个图必须满足禁团条件，并适用于每一种可数边染色。可数无限团及其颜色可以随染色而变。"
+        }
+      }
+    }
+  }
 }
